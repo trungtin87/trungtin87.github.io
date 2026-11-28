@@ -74,14 +74,14 @@ export interface SiteIdentityConfig {
 
 export const SITE_CONFIG: SiteIdentityConfig = {
   "siteTitle": "Bùi Gia Trang",
-  "tagline": "Tìm hiểu sự Huyền diệu của cái Không",
+  "tagline": "Chia sẽ những điều nhỏ bé mà bản thân đã ngộ ra hi vọng có ích với mọi người.",
   "siteIcon": "/favicon.png",
   "headerTitle": "Huyền Không Thư Quán",
   "headerNavLinks": [],
   "footerText": "@2026 HUYỀN KHÔNG THƯ QUÁN",
   "footerLinks": [],
   "authorName": "Huyền Không",
-  "authorBio": "Tác giả blog cá nhân chia sẻ ghi chép thực chiến, tiểu luận và góc nhìn dài hạn.",
+  "authorBio": "Một phàm nhân theo dấu chân của ĐẠO.",
   "themeMode": "light",
   "templateStyle": "monocle-magazine",
   "themeColors": {
