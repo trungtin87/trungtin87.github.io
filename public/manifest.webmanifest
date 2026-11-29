@@ -5,8 +5,8 @@
   "description": "Chia sẽ những điều nhỏ bé mà bản thân đã ngộ ra hi vọng có ích với mọi người.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F7FAF8",
-  "theme_color": "#F7FAF8",
+  "background_color": "#0E1512",
+  "theme_color": "#0E1512",
   "icons": [
     {
       "src": "./favicon.png",

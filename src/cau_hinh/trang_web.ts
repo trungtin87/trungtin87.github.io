@@ -82,8 +82,8 @@ export const SITE_CONFIG: SiteIdentityConfig = {
   "footerLinks": [],
   "authorName": "Huyền Không",
   "authorBio": "Một phàm nhân theo dấu chân của ĐẠO.",
-  "themeMode": "light",
-  "templateStyle": "monocle-magazine",
+  "themeMode": "dark",
+  "templateStyle": "newyorker-light",
   "themeColors": {
     "light": {
       "canvas": "#F7FAF8",
@@ -100,7 +100,7 @@ export const SITE_CONFIG: SiteIdentityConfig = {
       "link": "#6EE7B7"
     }
   },
-  "isMultiPage": true,
+  "isMultiPage": false,
   "pagesUrl": "https://trungtin87.github.io",
   "customDomain": "",
   "analyticsProvider": "none",

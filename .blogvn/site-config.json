@@ -11,9 +11,9 @@
   "githubOwner": "trungtin87",
   "githubRepo": "trungtin87.github.io",
   "pagesUrl": "https://trungtin87.github.io",
-  "themeMode": "light",
+  "themeMode": "dark",
   "postsDirectory": "src/content/bai_viet",
-  "astroTemplate": "monocle-magazine",
+  "astroTemplate": "newyorker-light",
   "liveChat": {
     "enabled": false,
     "title": "Trò chuyện với tác giả",
