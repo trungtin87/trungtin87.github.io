@@ -74,14 +74,14 @@ export interface SiteIdentityConfig {
 
 export const SITE_CONFIG: SiteIdentityConfig = {
   "siteTitle": "Bùi Gia Trang",
-  "tagline": "Chia sẽ những điều nhỏ bé mà bản thân đã ngộ ra hi vọng có ích với mọi người.",
+  "tagline": "ĐẠO - ÂM - DƯƠNG từ những chuyện lông gà, vỏ tỏi trong đời sống hàng ngày chốn nhân gian.",
   "siteIcon": "/favicon.png",
   "headerTitle": "Huyền Không Thư Quán",
   "headerNavLinks": [],
   "footerText": "@2026 HUYỀN KHÔNG THƯ QUÁN",
   "footerLinks": [],
   "authorName": "Huyền Không",
-  "authorBio": "Một phàm nhân theo dấu chân của ĐẠO.",
+  "authorBio": "ĐẠO của loài người gọi là NHÂN ĐẠO",
   "themeMode": "dark",
   "templateStyle": "newyorker-light",
   "themeColors": {
