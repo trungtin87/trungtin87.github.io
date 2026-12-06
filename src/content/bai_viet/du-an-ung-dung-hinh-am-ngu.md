@@ -12,7 +12,7 @@ tags:
 mo_ta: Ứng dụng Hình Âm Ngữ là hệ thống học đa ngôn ngữ trực quan, giúp người dùng chinh phục cùng lúc tối đa 7 ngôn ngữ (bao gồm 6 ngôn ngữ…
 ngay: '2026-12-06'
 anh_bia: https://trungtin87.github.io/tainguyen/hinhanh/uploads/20261206-file-000000008dbc82119af88a92577421a2-ebqbh9.webp
-nhap: true
+nhap: false
 seo_title: 'DỰ ÁN: ỨNG DỤNG HÌNH ÂM NGỮ — Ý tưởng'
 seo_description: 1.1. Tầm nhìn sản phẩm Hình Âm Ngữ là hệ thống học đa ngôn ngữ trực quan, giúp người dùng chinh phục cùng lúc tối đa 7 ngôn ngữ (bao gồm 6 ngôn ngữ phổ…
 ---
