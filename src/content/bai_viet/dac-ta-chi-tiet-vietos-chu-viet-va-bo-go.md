@@ -12,7 +12,7 @@ tags:
 mo_ta: 'ĐẶC TẢ CHI TIẾT: vietos chu viet (NV-A1) VÀ vietos bo go (NV-A2)'
 ngay: '2026-12-07'
 anh_bia: https://trungtin87.github.io/tainguyen/hinhanh/og-default.svg
-nhap: true
+nhap: false
 seo_title: 'ĐẶC TẢ CHI TIẾT: `vietos_chu_viet` (NV-A1) VÀ…'
 seo_description: 'ĐẶC TẢ CHI TIẾT: vietos chu viet (NV-A1) VÀ vietos bo go (NV-A2)'
 ---
