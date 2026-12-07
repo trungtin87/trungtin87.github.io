@@ -8,8 +8,8 @@ tags:
   - học ngoại ngữ
 mo_ta: 'ĐẶC TẢ DỰ ÁN: HÌNH ÂM NGỮ HINH AM NGU Phiên bản: 1.0 Bản phác thảo kiến trúc & sản phẩm Loại hình: Ứng dụng Web Đa nền tảng PWA - Progressive Web App / Local-Fi...'
 ngay: '2026-12-06'
-anh_bia: /tainguyen/hinhanh/og-default.svg
-nhap: true
+anh_bia: https://trungtin87.github.io/tainguyen/hinhanh/og-default.svg
+nhap: false
 ---
 
 ## 1. TỔNG QUAN DỰ ÁN & MỤC TIÊU
