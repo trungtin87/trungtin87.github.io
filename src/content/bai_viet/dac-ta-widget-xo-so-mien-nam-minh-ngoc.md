@@ -6,8 +6,8 @@ slug: dac-ta-widget-xo-so-mien-nam-minh-ngoc
 tags: []
 mo_ta: 'Đặc tả: Widget Xổ Số Miền Nam Minh Ngọc Phiên bản 1.0 · Nền tảng: Android · Phạm vi: chỉ miền Nam 1. Tổng quan Ứng dụng Android lấy kết quả xổ số miền Nam từ tr...'
 ngay: '2026-12-07'
-anh_bia: /tainguyen/hinhanh/og-default.svg
-nhap: true
+anh_bia: https://trungtin87.github.io/tainguyen/hinhanh/og-default.svg
+nhap: false
 ---
 
 # Đặc tả: Widget Xổ Số Miền Nam (Minh Ngọc)
