@@ -2,12 +2,19 @@
 tieu_de: 'ĐẶC TẢ CHI TIẾT: `vietos_chu_viet` (NV-A1) VÀ `vietos_bo_go` (NV-A2)'
 danh_muc: Ghi chép
 chuyen_muc: ghi-chep
-slug: dac-ta-chi-tiet-vietos-chu-viet-va-bo-go
-tags: []
-mo_ta: 'ĐẶC TẢ CHI TIẾT: vietos_chu_viet NV-A1 VÀ vietos_bo_go NV-A2 Phiên bản: 1.0 06/12/2026 — thuộc bộ đặc tả VietOS v1.1 Trạng thái: bản thiết kế để bắt đầu lập trì...'
+slug: dac-ta-chi-tiet-vietos-chu-viet-nv-a1-va-vietos-bo-go-nv-a2
+tags:
+  - ghi-chep
+  - dac-ta-chi
+  - 0-nguyen-tac
+  - phan-i-vietoschuviet
+  - 1-muc-tieu
+mo_ta: 'ĐẶC TẢ CHI TIẾT: vietos chu viet (NV-A1) VÀ vietos bo go (NV-A2)'
 ngay: '2026-12-07'
-anh_bia: /tainguyen/hinhanh/og-default.svg
+anh_bia: https://trungtin87.github.io/tainguyen/hinhanh/og-default.svg
 nhap: true
+seo_title: 'ĐẶC TẢ CHI TIẾT: `vietos_chu_viet` (NV-A1) VÀ…'
+seo_description: 'ĐẶC TẢ CHI TIẾT: vietos chu viet (NV-A1) VÀ vietos bo go (NV-A2)'
 ---
 
 # ĐẶC TẢ CHI TIẾT: `vietos_chu_viet` (NV-A1) VÀ `vietos_bo_go` (NV-A2)
